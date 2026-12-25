@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "slug": "tab-open",
+  "provider": "mrbuho-O",
+  "providerUrl": "https://github.com/mrbuho-O/signed-tab",
+  "logo": null,
+  "demo": {
+    "title": "open-a-tab.sh",
+    "language": "bash",
+    "code": "# Buy one signed daily rate ($0.03), then split $90 three ways\nbankr x402 call https://www.blockchainiq.co/api/x402/v1/oracle/price/WETH --max-payment 0.03 > price.json\nnode scripts/tab.mjs open --price price.json --asset WETH --usd 90 --payee 0xYOUR_ADDRESS --split 3 --out tab.json"
+  },
+  "setup": [
+    "Install Node.js 22 or later",
+    "Login: `bankr login email you@example.com`"
+  ],
+  "install": {
+    "type": "external",
+    "provider": "github",
+    "command": "install the tab-open skill from https://github.com/mrbuho-O/signed-tab/tree/main/skills/tab-open",
+    "reference": null
+  }
+}

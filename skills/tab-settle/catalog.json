@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "slug": "tab-settle",
+  "provider": "mrbuho-O",
+  "providerUrl": "https://github.com/mrbuho-O/signed-tab",
+  "logo": null,
+  "demo": {
+    "title": "who-has-paid.sh",
+    "language": "bash",
+    "code": "# Free. Matches each share by its exact amount\nnode scripts/tab.mjs settle --tab tab.json"
+  },
+  "setup": [
+    "Install Node.js 22 or later"
+  ],
+  "install": {
+    "type": "external",
+    "provider": "github",
+    "command": "install the tab-settle skill from https://github.com/mrbuho-O/signed-tab/tree/main/skills/tab-settle",
+    "reference": null
+  }
+}

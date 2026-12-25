@@ -1,0 +1,18 @@
+{
+  "name": "signed-tab",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "test": "node --test test/tab.test.mjs",
+    "quote": "node buy-price.mjs quote WETH",
+    "buy": "node buy-price.mjs buy WETH --pay 0.03"
+  },
+  "dependencies": {
+    "viem": "2.58.13"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+price*.json
+tab*.json
+*.pending
+.env*
+*.log
+*.pem
+*.key

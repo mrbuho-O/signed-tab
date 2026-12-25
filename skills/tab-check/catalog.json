@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "slug": "tab-check",
+  "provider": "mrbuho-O",
+  "providerUrl": "https://github.com/mrbuho-O/signed-tab",
+  "logo": null,
+  "demo": {
+    "title": "check-a-tab.sh",
+    "language": "bash",
+    "code": "# Free. Checks the rate, the payee and the amount before you pay\nnode scripts/tab.mjs check --tab tab.json --share 1 --payee 0xEXPECTED_ADDRESS --usd 30 --market 3120.55"
+  },
+  "setup": [
+    "Install Node.js 22 or later",
+    "Login: `bankr login email you@example.com`"
+  ],
+  "install": {
+    "type": "external",
+    "provider": "github",
+    "command": "install the tab-check skill from https://github.com/mrbuho-O/signed-tab/tree/main/skills/tab-check",
+    "reference": null
+  }
+}
